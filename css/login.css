@@ -1,0 +1,80 @@
+
+/* ==============================
+   moodie : login
+============================== */
+
+.login-page {
+    min-height: 100vh;
+    min-height: 100dvh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 30px 20px;
+}
+
+.login-content {
+    width: 100%;
+    max-width: 380px;
+    text-align: center;
+}
+
+.login-logo {
+    font-size: 32px;
+    font-weight: 600;
+    letter-spacing: 3px;
+    color: var(--color-text);
+}
+
+.login-message {
+    margin: 32px 0;
+    font-size: 19px;
+    line-height: 1.9;
+    font-weight: 500;
+}
+
+.login-card {
+    padding: 32px 22px;
+    background: var(--color-white);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-large);
+    box-shadow: var(--shadow-soft);
+}
+
+.login-description {
+    margin-bottom: 24px;
+    font-size: 14px;
+    color: #91A9AF;
+}
+
+.google-login-button {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+    padding: 13px 16px;
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-medium);
+    background: #FFFFFF;
+    font-size: 14px;
+    font-weight: 500;
+    transition: background 0.2s ease;
+}
+
+.google-login-button:active {
+    background: var(--color-secondary);
+}
+
+.google-mark {
+    font-family: Arial, sans-serif;
+    font-size: 20px;
+    font-weight: bold;
+    color: #4285F4;
+}
+
+.login-footer {
+    margin-top: 32px;
+    font-size: 12px;
+    letter-spacing: 2px;
+    color: #A7C5CC;
+}
