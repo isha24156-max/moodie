@@ -1,0 +1,164 @@
+
+/* ==============================
+   moodie : common style
+============================== */
+
+/* カラーテーマ */
+:root {
+    --color-background: #F5FAF9;
+    --color-secondary: #EAF3F2;
+    --color-main: #DDEDEB;
+    --color-accent: #C6DDE0;
+    --color-text: #718F99;
+
+    --color-white: #FFFFFF;
+    --color-border: #E2ECEB;
+
+    /* フォント */
+    --font-family: "Zen Maru Gothic", sans-serif;
+
+    /* 文字サイズ */
+    --font-size-small: 13px;
+    --font-size-normal: 15px;
+    --font-size-large: 17px;
+
+    /* 角丸 */
+    --radius-small: 12px;
+    --radius-medium: 18px;
+    --radius-large: 24px;
+
+    /* 影 */
+    --shadow-soft: 0 3px 12px rgba(113, 143, 153, 0.08);
+}
+
+/* 基本設定 */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    min-height: 100vh;
+    background: var(--color-background);
+    color: var(--color-text);
+    font-family: var(--font-family);
+    font-size: var(--font-size-normal);
+    line-height: 1.7;
+    -webkit-font-smoothing: antialiased;
+}
+
+/* ボタン */
+button {
+    font: inherit;
+    color: inherit;
+    cursor: pointer;
+    border: none;
+}
+
+/* 入力欄 */
+input,
+textarea,
+select {
+    font: inherit;
+    color: inherit;
+}
+
+/* リンク */
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+/* 画像 */
+img {
+    max-width: 100%;
+    display: block;
+}
+
+/* 共通コンテンツ幅 */
+.container {
+    width: 100%;
+    max-width: 600px;
+    margin: 0 auto;
+    padding: 24px 20px 100px;
+}
+
+/* 共通カード */
+.card {
+    background: var(--color-white);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-large);
+    padding: 20px;
+    box-shadow: var(--shadow-soft);
+}
+
+/* 共通ボタン */
+.primary-button {
+    width: 100%;
+    padding: 13px 20px;
+    border-radius: var(--radius-medium);
+    background: var(--color-main);
+    color: var(--color-text);
+    font-weight: 600;
+    transition: opacity 0.2s ease;
+}
+
+.primary-button:active {
+    opacity: 0.7;
+}
+
+
+
+/* 下部ナビゲーション */
+.bottom-nav {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    z-index: 100;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 10px 8px calc(10px + env(safe-area-inset-bottom));
+    background: rgba(255, 255, 255, 0.94);
+    border-top: 1px solid var(--color-border);
+    backdrop-filter: blur(10px);
+}
+
+.nav-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 4px;
+    flex: 1;
+    color: #B1C4C8;
+    font-size: 11px;
+    transition: color 0.2s ease;
+}
+
+.nav-item.active {
+    color: var(--color-text);
+}
+
+.nav-item img,
+.nav-item svg {
+    display: block;
+    width: 24px !important;
+    height: 24px !important;
+    max-width: 24px;
+    max-height: 24px;
+    flex: 0 0 24px;
+    object-fit: contain;
+}
+
+/* スマートフォン対応 */
+@media (max-width: 480px) {
+    .container {
+        padding: 20px 16px 100px;
+    }
+
+    .card {
+        padding: 17px;
+    }
+}
