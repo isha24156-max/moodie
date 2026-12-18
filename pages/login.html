@@ -1,0 +1,70 @@
+
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ログイン | moodie</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="../css/common.css">
+    <link rel="stylesheet" href="../css/login.css">
+</head>
+<body>
+    <main class="login-page">
+        <div class="login-content">
+
+            <h1 class="login-logo">moodie</h1>
+
+            <p class="login-message">
+                今日の気持ちを、<br>
+                そっと残そう。
+            </p>
+
+            <div class="login-card">
+                <p class="login-description">
+                    あなたの日々を、ここに。
+                </p>
+
+                <button class="google-login-button" type="button">
+                    <span class="google-mark">G</span>
+                    Googleでログイン
+                </button>
+            </div>
+
+            <p class="login-footer">
+                your little diary
+            </p>
+
+        </div>
+    </main>
+
+    <script type="module">
+        import {
+            onAuthStateChanged
+        } from "https://www.gstatic.com/firebasejs/12.15.0/firebase-auth.js";
+    
+        import { auth } from "../js/firebase.js";
+        import { loginWithGoogle } from "../js/auth.js";
+    
+        // ログイン状態を確認
+        onAuthStateChanged(auth, (user) => {
+            if (user) {
+                window.location.href = "home.html";
+            }
+        });
+    
+        // Googleログインボタン
+        const loginButton = document.querySelector(".google-login-button");
+    
+        loginButton.addEventListener("click", () => {
+            loginWithGoogle();
+        });
+    </script>
+</body>
+</html>
