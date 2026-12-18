@@ -1,0 +1,102 @@
+
+/* ==============================
+   moodie : settings
+   ============================== */
+
+.settings-container {
+    padding: 28px 20px 110px;
+}
+
+/* ヘッダー */
+.settings-header {
+    margin-bottom: 28px;
+}
+
+.settings-header h1 {
+    color: var(--color-text);
+    font-size: 23px;
+    font-weight: 600;
+}
+
+.settings-header p {
+    margin-top: 6px;
+    color: #A0B5BA;
+    font-size: 12px;
+}
+
+/* 設定カード */
+.settings-section {
+    margin-bottom: 20px;
+    padding: 20px 18px;
+    border-radius: 20px;
+    background: #FFFFFF;
+    box-shadow: 0 3px 12px rgba(100, 130, 135, 0.06);
+}
+
+.settings-section h2 {
+    margin: 0 0 14px;
+    color: var(--color-text);
+    font-size: 15px;
+    font-weight: 600;
+}
+
+/* 設定項目 */
+.setting-item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 14px 0;
+    border-bottom: 1px solid #F0F5F4;
+}
+
+.setting-item:last-child {
+    border-bottom: none;
+    padding-bottom: 0;
+}
+
+.setting-info h3 {
+    color: var(--color-text);
+    font-size: 13px;
+    font-weight: 500;
+}
+
+.setting-info p {
+    margin-top: 5px;
+    color: #A0B5BA;
+    font-size: 11px;
+}
+
+/* テーマカラー選択 */
+.theme-options {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+}
+
+.theme-option {
+    width: 23px;
+    height: 23px;
+    padding: 0;
+    border: 2px solid transparent;
+    border-radius: 50%;
+    cursor: pointer;
+}
+
+.theme-option.selected {
+    border-color: var(--color-text);
+    outline: 2px solid #FFFFFF;
+    outline-offset: -4px;
+}
+
+/* フォント選択 */
+.setting-select {
+    max-width: 145px;
+    padding: 7px 10px;
+    border: 1px solid #E2ECEB;
+    border-radius: 10px;
+    background: #F5FAF9;
+    color: var(--color-text);
+    font-family: inherit;
+    font-size: 11px;
+    outline: none;
+}
