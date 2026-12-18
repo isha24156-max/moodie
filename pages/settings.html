@@ -1,0 +1,141 @@
+
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>設定 | moodie</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="../css/common.css">
+    <link rel="stylesheet" href="../css/settings.css">
+
+    <!-- JavaScript -->
+    <script src="../js/settings.js" defer></script>
+    <script type="module" src="../js/auth-guard.js"></script>
+</head>
+
+<body>
+
+    <main class="settings-container">
+
+        <header class="settings-header">
+            <h1>設定</h1>
+            <p>自分好みにカスタマイズ</p>
+        </header>
+
+        <section class="settings-section">
+            <h2>表示設定</h2>
+
+            <div class="setting-item">
+                <div class="setting-info">
+                    <h3>テーマカラー</h3>
+                    <p>アプリの色を変更できます</p>
+                </div>
+            
+                <div class="theme-options">
+                    <button class="theme-option selected" data-theme="mint"
+                        style="background: #DDEDEB;" aria-label="ミント"></button>
+                    <button class="theme-option" data-theme="pink"
+                        style="background: #F3DDE3;" aria-label="ピンク"></button>
+                    <button class="theme-option" data-theme="lavender"
+                        style="background: #E6E0F2;" aria-label="ラベンダー"></button>
+                    <button class="theme-option" data-theme="cream"
+                        style="background: #F1E9D8;" aria-label="クリーム"></button>
+                </div>
+            </div>
+
+            <div class="setting-item">
+                <div class="setting-info">
+                    <h3>フォント</h3>
+                    <p>文字のデザインを変更できます</p>
+                </div>
+            
+                <select id="font-select" class="setting-select">
+                    <option value="zen">丸みのある文字</option>
+                    <option value="sans">シンプルな文字</option>
+                    <option value="serif">明朝体</option>
+                </select>
+            </div>
+
+            <div class="setting-item">
+                <div class="setting-info">
+                    <h3>文字サイズ</h3>
+                    <p>文字の大きさを変更できます</p>
+                </div>
+            
+                <select id="size-select" class="setting-select">
+                    <option value="small">小さめ</option>
+                    <option value="normal">標準</option>
+                    <option value="large">大きめ</option>
+                </select>
+            </div>
+        </section>
+
+        <section class="settings-section">
+            <h2>アカウント</h2>
+
+            <div class="setting-item">
+                <div class="setting-info">
+                    <h3>Googleアカウント</h3>
+                    <p id="account-status">ログインしていません</p>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- 下部ナビゲーション -->
+    <nav class="bottom-nav">
+
+        <a href="home.html" class="nav-item">
+            <span class="nav-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7">
+                    <path d="M3 10.5L12 3l9 7.5"></path>
+                    <path d="M5.5 9.5V21h13V9.5"></path>
+                    <path d="M9 21v-7h6v7"></path>
+                </svg>
+            </span>
+            <span>ホーム</span>
+        </a>
+
+        <a href="calendar.html" class="nav-item">
+            <span class="nav-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7">
+                    <rect x="3" y="5" width="18" height="16" rx="2"></rect>
+                    <path d="M16 3v4M8 3v4M3 10h18"></path>
+                </svg>
+            </span>
+            <span>カレンダー</span>
+        </a>
+
+        <a href="diary-list.html" class="nav-item">
+            <span class="nav-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7">
+                    <path d="M5 4h14v16H5z"></path>
+                    <path d="M8 8h8M8 12h8M8 16h5"></path>
+                </svg>
+            </span>
+            <span>日記一覧</span>
+        </a>
+
+        <a href="settings.html" class="nav-item active">
+            <span class="nav-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7">
+                    <circle cx="12" cy="12" r="3"></circle>
+                    <path d="M19.4 15a1.7 1.7 0 0 0 .3 1.9l.1.1-1.7 2.9-.2-.1a1.7 1.7 0 0 0-1.8.1l-.2.1h-3.4l-.1-.2a1.7 1.7 0 0 0-1.5-1l-.2.1-2.9-1.7.1-.2a1.7 1.7 0 0 0-.1-1.8l-.1-.2v-3.4l.2-.1a1.7 1.7 0 0 0 1-1.5l-.1-.2 1.7-2.9.2.1a1.7 1.7 0 0 0 1.8-.1l.2-.1h3.4l.1.2a1.7 1.7 0 0 0 1.5 1l.2-.1 2.9 1.7-.1.2a1.7 1.7 0 0 0 .1 1.8l.1.2z"></path>
+                </svg>
+            </span>
+            <span>設定</span>
+        </a>
+
+    </nav>
+
+</body>
+</html>
