@@ -1,0 +1,208 @@
+/* ==============================
+   moodie : diary list
+   ============================== */
+
+.list-container {
+    padding-top: 28px;
+    padding-bottom: 110px;
+}
+
+/* ヘッダー */
+.list-header {
+    margin-bottom: 28px;
+}
+
+.list-title-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+}
+
+.list-header h1 {
+    color: var(--color-text);
+    font-size: 23px;
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+.list-header p {
+    margin-top: 6px;
+    color: #A0B5BA;
+    font-size: 12px;
+}
+
+/* 年・月・日 切り替え */
+.view-switch {
+    position: relative;
+    display: flex;
+    align-items: center;
+    width: 126px;
+    height: 36px;
+    padding: 3px;
+    border-radius: 30px;
+    background: #EAF3F2;
+    flex-shrink: 0;
+}
+
+.view-option {
+    position: relative;
+    z-index: 2;
+    flex: 1;
+    height: 30px;
+    border: none;
+    background: transparent;
+    color: #A7C5CC;
+    font-family: inherit;
+    font-size: 13px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: color 0.2s ease;
+}
+
+.view-option.active {
+    color: var(--color-text);
+}
+
+.view-slider {
+    position: absolute;
+    z-index: 1;
+    top: 3px;
+    left: 3px;
+    width: 40px;
+    height: 30px;
+    border-radius: 30px;
+    background: #FFFFFF;
+    box-shadow: 0 2px 6px rgba(100, 130, 135, 0.08);
+    transition: transform 0.25s ease;
+}
+
+/* 年一覧 */
+.year-list {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.year-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+    border-radius: 18px;
+    background: #FFFFFF;
+    box-shadow: 0 3px 12px rgba(100, 130, 135, 0.06);
+    color: var(--color-text);
+    cursor: pointer;
+    transition: transform 0.2s ease;
+}
+
+.year-item:active {
+    transform: scale(0.98);
+}
+
+.year-item span {
+    font-size: 17px;
+    font-weight: 600;
+}
+
+.year-item .arrow {
+    color: #A7C5CC;
+    font-size: 18px;
+}
+
+/* 月一覧 */
+.month-list {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.month-items {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.selected-year {
+    color: var(--color-text);
+    font-size: 20px;
+    font-weight: 600;
+}
+
+/* 戻るボタン */
+.back-button {
+    padding: 6px 0;
+    border: none;
+    background: transparent;
+    color: #8FAEB5;
+    font-family: inherit;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+/* 非表示 */
+.year-list[hidden],
+.month-list[hidden] {
+    display: none !important;
+}
+
+/* 日一覧 */
+.day-item {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.day-info {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 6px;
+    width: 65px;
+    flex-shrink: 0;
+    white-space: nowrap;
+}
+
+.day-number {
+    color: var(--color-text);
+    font-size: 15px;
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+.day-mood-icon {
+    width: 22px;
+    height: 22px;
+    object-fit: contain;
+}
+
+.day-titles {
+    flex: 1;
+    min-width: 0;
+}
+
+.day-titles p {
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    color: #8FAEB5;
+    font-size: 15px;
+    margin: 2px 0;
+}
+
+.day-diary-time {
+    display: inline-block;
+    margin-right: 8px;
+    color: #A7C5CC;
+    font-size: 8px;
+    font-weight: 500;
+}
+
+.mood-display {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    white-space: nowrap;
+    width: fit-content;
+}
