@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>moodie - your little diary</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/common.css">
+    <link rel="stylesheet" href="css/splash.css">
+</head>
+
+<body>
+    <main class="splash">
+        <span class="decoration one">✦</span>
+        <span class="decoration two">☁</span>
+        <span class="decoration three">✧</span>
+        <span class="decoration four">☾</span>
+
+        <div class="splash-content">
+            <h1 class="splash-logo">moodie</h1>
+            <p class="splash-subtitle">your little diary</p>
+        </div>
+    </main>
+
+    <script>
+        // 起動画面の表示後、ログイン画面へ移動
+        setTimeout(() => {
+            window.location.href = "pages/login.html";
+        }, 2000);
+    </script>
+</body>
+</html>
