@@ -4,6 +4,259 @@
 ============================== */
 
 .diary-container {
+/* ==============================
+   moodie : diary
+============================== */
+
+.diary-container {
+    padding-top: 24px;
+}
+
+/* ヘッダー */
+.diary-header {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    margin-bottom: 28px;
+}
+
+.diary-header h1 {
+    font-size: 20px;
+    font-weight: 600;
+}
+
+.back-button {
+    width: 38px;
+    height: 38px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 50%;
+    background: var(--color-secondary);
+    font-size: 20px;
+}
+
+/* 入力フォーム */
+#diary-form {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+#diary-form .card {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+/* ラベル */
+#diary-form label {
+    font-size: 14px;
+    font-weight: 600;
+}
+
+#diary-form label span {
+    font-size: 12px;
+    font-weight: 400;
+    opacity: 0.7;
+}
+
+/* 入力欄 */
+#diary-form input,
+#diary-form textarea {
+    width: 100%;
+    padding: 12px 14px;
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-medium);
+    background: #FAFCFC;
+    outline: none;
+}
+
+#diary-form input:focus,
+#diary-form textarea:focus {
+    border-color: var(--color-accent);
+}
+
+/* 日記本文 */
+#diary-content {
+    min-height: 260px;
+    resize: vertical;
+    line-height: 1.8;
+}
+
+#diary-content::placeholder,
+#diary-title::placeholder {
+    color: #B5C6CA;
+}
+
+/* 文字数 */
+.character-count {
+    text-align: right;
+    font-size: 12px;
+    color: #A7B9BE;
+}
+
+/* 保存ボタン */
+#diary-form .primary-button {
+    margin-top: 8px;
+}
+
+
+/* ==============================
+   日記詳細画面
+============================== */
+
+.diary-detail-container {
+    padding-top: 24px;
+}
+
+.diary-detail-card {
+    min-height: 300px;
+    padding: 24px 20px;
+}
+
+/* 日付 */
+.detail-date {
+    font-size: 14px;
+    font-weight: 600;
+}
+
+/* 時間 */
+.detail-time {
+    margin-top: 4px;
+    font-size: 12px;
+    color: #A0B5BA;
+}
+
+/* タイトル */
+.detail-title {
+    margin-top: 28px;
+    font-size: 19px;
+    font-weight: 600;
+    line-height: 1.6;
+}
+
+/* タイトルがない場合 */
+.detail-title:empty {
+    display: none;
+}
+
+/* 本文 */
+.detail-content {
+    margin-top: 20px;
+    font-size: 14px;
+    line-height: 2;
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+}
+
+/* 操作ボタン */
+.diary-detail-actions {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-top: 20px;
+}
+
+.delete-button {
+    width: 100%;
+    padding: 12px;
+    border-radius: var(--radius-medium);
+    background: #F5EAEA;
+    color: #B58D8D;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+/* ==============================
+   削除確認ダイアログ
+   ============================== */
+
+.delete-modal {
+    position: fixed;
+    inset: 0;
+    z-index: 200;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 24px;
+    background: rgba(75, 100, 105, 0.3);
+    backdrop-filter: blur(3px);
+}
+
+.delete-modal[hidden] {
+    display: none;
+}
+
+.delete-modal-card {
+    width: 100%;
+    max-width: 320px;
+    padding: 28px 22px 22px;
+    border-radius: 22px;
+    background: #FFFFFF;
+    text-align: center;
+    box-shadow: 0 8px 30px rgba(100, 130, 135, 0.15);
+}
+
+.delete-modal-title {
+    color: var(--color-text);
+    font-size: 16px;
+    font-weight: 600;
+}
+
+.delete-modal-text {
+    margin-top: 10px;
+    color: #A0B5BA;
+    font-size: 12px;
+}
+
+.delete-modal-buttons {
+    display: flex;
+    gap: 10px;
+    margin-top: 24px;
+}
+
+.delete-modal-buttons button {
+    flex: 1;
+    padding: 12px 8px;
+    border-radius: 12px;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+#cancel-delete {
+    background: #EAF3F2;
+    color: var(--color-text);
+}
+
+#confirm-delete {
+    background: #F3E5E5;
+    color: #B58D8D;
+}
+
+/* ==============================
+   スマホ表示のはみ出し防止
+   ============================== */
+
+#diary-form input {
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
+    box-sizing: border-box;
+}
+
+.diary-detail-card {
+    width: 100%;
+    min-width: 0;
+    box-sizing: border-box;
+    overflow-wrap: anywhere;
+}
+
+.detail-date,
+.detail-time {
+    max-width: 100%;
+    overflow-wrap: anywhere;
+}
     padding-top: 24px;
 }
 
