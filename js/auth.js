@@ -1,4 +1,3 @@
-
 import {
     signInWithPopup,
     signOut
