@@ -1,15 +1,3 @@
-
-<!DOCTYPE html>
-<html lang="ja">
-
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <title>日記の詳細 | moodie</title>
-
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href=
 <!DOCTYPE html>
 <html lang="ja">
 
@@ -29,66 +17,6 @@
     <script type="module" src="../js/diary-detail.js"></script>
     <script type="module" src="../js/auth-guard.js"></script>
     <script src="../js/common.js" defer></script>
-</head>
-
-<body>
-
-    <main class="container diary-detail-container">
-
-        <header class="diary-header">
-            <button type="button" class="back-button" id="detail-back">
-                ←
-            </button>
-            <h1>日記</h1>
-        </header>
-
-        <article class="diary-detail-card card">
-
-            <p class="detail-date" id="detail-date"></p>
-
-            <p class="detail-time" id="detail-time"></p>
-
-            <h2 class="detail-title" id="detail-title"></h2>
-
-            <div class="detail-content" id="detail-content"></div>
-
-        </article>
-
-        <div class="diary-detail-actions">
-            <button type="button" id="edit-diary" class="primary-button">
-                編集する
-            </button>
-
-            <button type="button" id="delete-diary" class="delete-button">
-                削除する
-            </button>
-        </div>
-
-        <!-- 削除確認ダイアログ -->
-        <div class="delete-modal" id="delete-modal" hidden>
-            <div class="delete-modal-card">
-                <p class="delete-modal-title">この日記を削除しますか？</p>
-                <p class="delete-modal-text">削除した日記は元に戻せません。</p>
-        
-                <div class="delete-modal-buttons">
-                    <button type="button" id="cancel-delete">キャンセル</button>
-                    <button type="button" id="confirm-delete">削除する</button>
-                </div>
-            </div>
-        </div>
-
-    </main>
-
-</body>
-</html>
-"https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@400;500;600;700&display=swap" rel="stylesheet">
-
-    <link rel="stylesheet" href="../css/common.css">
-    <link rel="stylesheet" href="../css/diary.css">
-
-    <script src="../js/diary-detail.js" defer></script>
-    <script type="module" src="../js/auth-guard.js"></script>
 </head>
 
 <body>
