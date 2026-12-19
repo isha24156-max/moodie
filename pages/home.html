@@ -3,7 +3,148 @@
 <html lang="ja">
 <head>
     <meta charset="UTF-8">
+    <meta name="vi
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ホーム | moodie</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="../css/common.css">
+    <link rel="stylesheet" href="../css/home.css">
+
+    <script src="../js/common.js" defer></script>
+    <script type="module" src="../js/home.js"></script>
+    <script type="module" src="../js/auth-guard.js"></script>
+</head>
+<body>
+
+    <main class="container home-container">
+
+        <!-- ヘッダー -->
+        <header class="home-header">
+            <h1 class="home-logo">moodie</h1>
+            <p class="home-date" id="today-date"></p>
+        </header>
+
+        <!-- 今日のひとこと -->
+        <section class="message-card card">
+            <p class="section-label">TODAY'S MESSAGE</p>
+            <p class="today-message" id="today-message"></p>
+        </section>
+
+        <!-- 今日の気分 -->
+        <section class="mood-section">
+            <div class="section-heading">
+                <h2>今日の気分</h2>
+                <p>今の気持ちを選んでみよう。</p>
+            </div>
+
+            <div class="mood-card card">
+                <div class="mood-options" id="mood-options">
+                    <button class="mood-option" data-mood="fun" aria-label="たのしい">
+                        <img src="../assets/images/mood-fun.svg" alt="">
+                    </button>
+                
+                    <button class="mood-option" data-mood="happy" aria-label="うれしい">
+                        <img src="../assets/images/mood-happy.svg" alt="">
+                    </button>
+                
+                    <button class="mood-option" data-mood="normal" aria-label="ふつう">
+                        <img src="../assets/images/mood-normal.svg" alt="">
+                    </button>
+                
+                    <button class="mood-option" data-mood="sad" aria-label="かなしい">
+                        <img src="../assets/images/mood-sad.svg" alt="">
+                    </button>
+                
+                    <button class="mood-option" data-mood="tired" aria-label="つかれた">
+                        <img src="../assets/images/mood-tired.svg" alt="">
+                    </button>
+                </div>
+                
+                <p class="mood-hint" id="mood-hint">
+                    タップして今日の気分を選択
+                </p>
+
+                <div class="selected-mood" id="selected-mood" hidden>
+                    <img id="selected-mood-icon" src="" alt="">
+                    <span id="selected-mood-name"></span>
+                    <button type="button" id="change-mood">変更する</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- 今日の日記 -->
+        <section class="diary-section">
+            <div class="section-heading diary-heading">
+                <div>
+                    <h2>今日の日記</h2>
+                    <p>今日の出来事を振り返ろう。</p>
+                </div>
+            
+                <a href="diary-edit.html" class="add-diary-button">
+                    ＋ 日記を書く
+                </a>
+            </div>
+
+            <div class="diary-list" id="today-diaries">
+                <div class="empty-diary card">
+                    <p>まだ日記がありません</p>
+                    <span>今日の出来事を残してみよう。</span>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- 下部ナビゲーション -->
+    <nav class="bottom-nav">
+        <a href="home.html" class="nav-item active">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+                <path d="m3 10 9-7 9 7"/>
+                <path d="M5 9v12h14V9"/>
+                <path d="M9 21v-7h6v7"/>
+            </svg>
+            <span>ホーム</span>
+        </a>
+    
+        <a href="calendar.html" class="nav-item">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="3" y="5" width="18" height="16" rx="2"/>
+                <path d="M16 3v4M8 3v4M3 10h18"/>
+                <path d="M8 14h.01M12 14h.01M16 14h.01M8 17h.01M12 17h.01"/>
+            </svg>
+            <span>カレンダー</span>
+        </a>
+    
+        <a href="diary-list.html" class="nav-item">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M5 4.5A2.5 2.5 0 0 1 7.5 2H20v19H7.5A2.5 2.5 0 0 1 5 18.5z"/>
+                <path d="M5 4.5v14M9 7h7M9 11h7M9 15h5"/>
+            </svg>
+            <span>日記一覧</span>
+        </a>
+    
+        <a href="settings.html" class="nav-item">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="12" r="3"/>
+                <path d="M19.4 15a1.7 1.7 0 0 0 .3 1.9l.1.1-1.7 2.9-.2-.1a1.7 1.7 0 0 0-1.8.1l-.2.1h-3.4l-.1-.2a1.7 1.7 0 0 0-1.5-1h-.2l-1.7-2.9.1-.2a1.7 1.7 0 0 0-.3-1.8l-.1-.2v-3.4l.2-.1a1.7 1.7 0 0 0 1-1.5v-.2l2.9-1.7.2.1a1.7 1.7 0 0 0 1.8-.3l.2-.1h3.4l.1.2a1.7 1.7 0 0 0 1.5 1h.2l1.7 2.9-.1.2a1.7 1.7 0 0 0 .3 1.8z"/>
+            </svg>
+            <span>設定</span>
+        </a>
+    </nav>
+
+</body>
+</html>
+ewport" content="width=device-width, initial-scale=1.0">
     <title>ホーム | moodie</title>
 
     <!-- Google Fonts -->
