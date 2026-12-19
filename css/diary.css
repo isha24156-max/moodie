@@ -233,7 +233,15 @@
    スマホ表示のはみ出し防止
    ============================== */
 
-#diary-form input {
+/* スマホ表示のはみ出し防止 */
+#diary-form .card {
+    width: 100%;
+    min-width: 0;
+    box-sizing: border-box;
+}
+
+#diary-form input,
+#diary-form textarea {
     width: 100%;
     max-width: 100%;
     min-width: 0;
