@@ -260,3 +260,15 @@
     max-width: 100%;
     overflow-wrap: anywhere;
 }
+
+/* iPhoneの日付・時間入力欄の幅調整 */
+#diary-date,
+#diary-time {
+    display: block;
+    width: calc(100% - 24px);
+    max-width: calc(100% - 24px);
+    min-width: 0;
+    box-sizing: border-box;
+    -webkit-appearance: none;
+    appearance: none;
+}
